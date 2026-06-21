@@ -1,0 +1,33 @@
+{
+  "name": "game-lighting-effect",
+  "version": "1.0.0",
+  "description": "This is a small library that is convenient for the development of game lighting effects in Mirabox Craft",
+  "main": "dist/main.js",
+  "bin": {
+    "game-lighting-effect": "./dist/scripts/game-lighting-effect.js"
+  },
+  "scripts": {
+    "build:app": "tsc -p tsconfig.app.json",
+    "build:scripts": "tsc -p tsconfig.node.json"
+  },
+  "keywords": [],
+  "author": "zhang pan",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "rolldown": "^1.1.2",
+    "typescript": "^6.0.3"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "types": "./dist/types/main.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/main.d.ts",
+      "import": "./dist/main.js"
+    }
+  }
+}
